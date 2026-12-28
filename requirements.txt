@@ -1,0 +1,1 @@
+# Static flyer branch: no Python dependencies required.

@@ -1,10 +1,14 @@
-# Lee Fisher Work
+# FFO Customer Dashboard
 
-Florida Fishing Outfitters sales dashboards, separated from the BayGame project after the December 2026 Christmas campaign.
+The original customer-facing Christmas Closeout flyer, migrated unchanged from `SlothBasket/BayGame`, branch `ffo-customer-flyer`, commit `d10eae108f5a2eb7d16d320709e3eaab2fc0178c`.
 
-- `manager-dashboard`: internal manager-facing sale and inventory planning application.
-- `customer-dashboard`: public-facing sale flyer, product offers, images, and catalog matching tools.
+## Application
 
-Each branch is a separate application snapshot. Switch to the relevant branch before making changes or configuring a deployment. This main branch is an index, not an application.
+- `customer-flyer/index.html`: customer-facing dashboard.
+- `customer-flyer/offers.js`: campaign offer data.
+- `customer-flyer/images.js`, `customer-flyer/logos/`, `customer-flyer/photos/`: product imagery and store branding.
+- `flyer-tools/`: historical catalog matching scripts and variant identifiers.
 
-The original campaign deployments and operational data on Render are not part of this Git repository. No database credentials, dashboard passwords, API tokens, or Render environment-variable values should be committed here.
+Serve the `customer-flyer/` directory as a static site (e.g. `python3 -m http.server 8000 --directory customer-flyer`). The existing flyer source files, images, and offer data remain unchanged. For a future Render static-site deployment, point to this branch and publish the `customer-flyer` directory.
+
+The original one-time catalog workflows are preserved for reference. Their branch filters still refer to the old branch name, so they will not automatically run on this branch. The original Render service has not been reconnected to this repository.
