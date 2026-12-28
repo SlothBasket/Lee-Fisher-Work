@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.ffo-deps/
+node_modules/
+*.dump
+*.sql.gz
